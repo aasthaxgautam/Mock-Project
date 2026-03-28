@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campaign Brief — Coloplast Ireland</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0F1923;
+    --paper: #F7F4EF;
+    --teal: #00707A;
+    --teal-light: #E0F0F1;
+    --teal-mid: #4DA8B0;
+    --sand: #E8E1D5;
+    --rust: #C4573A;
+    --muted: #7A7570;
+    --serif: 'DM Serif Display', Georgia, serif;
+    --sans: 'DM Sans', system-ui, sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page { max-width: 860px; margin: 0 auto; padding: 0 0 80px; }
+
+  /* HEADER */
+  .header {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 52px 56px 44px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 280px; height: 280px;
+    border-radius: 50%;
+    background: var(--teal);
+    opacity: 0.18;
+  }
+
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: 30%;
+    width: 180px; height: 180px;
+    border-radius: 50%;
+    background: var(--teal-mid);
+    opacity: 0.12;
+  }
+
+  .header-meta {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--teal-mid);
+    margin-bottom: 18px;
+  }
+
+  .header h1 {
+    font-family: var(--serif);
+    font-size: 46px;
+    line-height: 1.1;
+    color: #fff;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .header h1 em {
+    font-style: italic;
+    color: var(--teal-mid);
+  }
+
+  .header-sub {
+    font-size: 14px;
+    color: rgba(247,244,239,0.65);
+    margin-top: 14px;
+    font-weight: 300;
+    position: relative;
+    z-index: 1;
+  }
+
+  .header-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 28px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .pill {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    padding: 5px 14px;
+    border-radius: 100px;
+  }
+
+  /* AUTHOR STRIP */
+  .author-strip {
+    background: var(--teal);
+    padding: 14px 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .author-strip span {
+    color: #fff;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+  }
+
+  .author-strip .role { opacity: 0.7; font-weight: 300; }
+
+  /* BODY */
+  .body { padding: 56px 56px 0; }
+
+  .section { margin-bottom: 52px; }
+
+  .section-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--teal-light);
+  }
+
+  .section h2 {
+    font-family: var(--serif);
+    font-size: 28px;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 16px;
+  }
+
+  .section p {
+    color: #3A3530;
+    line-height: 1.75;
+    margin-bottom: 12px;
+  }
+
+  /* INSIGHT CARD */
+  .insight-card {
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 4px;
+    padding: 32px 36px;
+    margin: 28px 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .insight-card::before {
+    content: '\201C';
+    font-family: var(--serif);
+    font-size: 120px;
+    color: var(--teal);
+    opacity: 0.3;
+    position: absolute;
+    top: -10px; left: 20px;
+    line-height: 1;
+  }
+
+  .insight-card p {
+    font-family: var(--serif);
+    font-size: 20px;
+    font-style: italic;
+    line-height: 1.5;
+    color: #fff;
+    position: relative;
+    z-index: 1;
+    margin: 0;
+  }
+
+  .insight-card .source {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-style: normal;
+    color: var(--teal-mid);
+    margin-top: 14px;
+    display: block;
+    letter-spacing: 0.06em;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+
+  /* STAT ROW */
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 28px 0;
+  }
+
+  .stat-box {
+    background: var(--teal-light);
+    border-left: 3px solid var(--teal);
+    padding: 20px 22px;
+    border-radius: 0 4px 4px 0;
+  }
+
+  .stat-box .number {
+    font-family: var(--serif);
+    font-size: 36px;
+    color: var(--teal);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+
+  .stat-box .label {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.4;
+    font-weight: 500;
+  }
+
+  .stat-box .source-tag {
+    font-size: 10px;
+    color: var(--teal);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-top: 8px;
+    display: block;
+  }
+
+  /* STRATEGY GRID */
+  .strategy-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  .strategy-card {
+    border: 1px solid var(--sand);
+    border-radius: 4px;
+    padding: 24px 26px;
+    background: #fff;
+  }
+
+  .strategy-card .icon {
+    width: 36px; height: 36px;
+    background: var(--teal-light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+    font-size: 16px;
+  }
+
+  .strategy-card h3 {
+    font-family: var(--serif);
+    font-size: 17px;
+    margin-bottom: 8px;
+    color: var(--ink);
+  }
+
+  .strategy-card p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.65;
+    margin: 0;
+  }
+
+  /* HCP JOURNEY */
+  .hcp-journey {
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .hcp-card {
+    background: #fff;
+    border: 1px solid var(--sand);
+    border-top: 3px solid var(--teal);
+    border-radius: 0 0 4px 4px;
+    padding: 22px 24px;
+  }
+
+  .hcp-card h4 {
+    font-family: var(--serif);
+    font-size: 16px;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+
+  .hcp-card ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .hcp-card ul li {
+    font-size: 13px;
+    color: #3A3530;
+    line-height: 1.6;
+    padding: 5px 0;
+    border-bottom: 1px solid var(--teal-light);
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .hcp-card ul li:last-child { border-bottom: none; }
+
+  .hcp-card ul li::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--teal);
+    border-radius: 50%;
+    margin-top: 7px;
+    flex-shrink: 0;
+  }
+
+  .hcp-full {
+    background: #fff;
+    border: 1px solid var(--sand);
+    border-top: 3px solid var(--teal);
+    border-radius: 0 0 4px 4px;
+    padding: 22px 24px;
+    margin-top: 16px;
+  }
+
+  .hcp-full h4 {
+    font-family: var(--serif);
+    font-size: 16px;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+
+  .hcp-full ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 24px;
+  }
+
+  .hcp-full ul li {
+    font-size: 13px;
+    color: #3A3530;
+    line-height: 1.6;
+    padding: 5px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .hcp-full ul li::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--teal);
+    border-radius: 50%;
+    margin-top: 7px;
+    flex-shrink: 0;
+  }
+
+  /* CHANNEL TABLE */
+  .channel-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 13.5px;
+  }
+
+  .channel-table thead tr { background: var(--ink); color: #fff; }
+
+  .channel-table th {
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .channel-table td {
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--sand);
+    vertical-align: top;
+    color: #3A3530;
+  }
+
+  .channel-table tr:nth-child(even) td { background: rgba(0,112,122,0.03); }
+
+  .channel-table .tag {
+    display: inline-block;
+    background: var(--teal-light);
+    color: var(--teal);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 100px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  /* TIMELINE */
+  .timeline { margin-top: 20px; position: relative; }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 18px; top: 0; bottom: 0;
+    width: 2px;
+    background: var(--teal-light);
+  }
+
+  .timeline-item {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 24px;
+    position: relative;
+  }
+
+  .timeline-dot {
+    width: 36px; height: 36px;
+    background: var(--teal);
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    position: relative;
+    z-index: 1;
+  }
+
+  .timeline-content h4 {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--ink);
+    margin-bottom: 4px;
+    padding-top: 7px;
+  }
+
+  .timeline-content p { font-size: 13px; color: var(--muted); margin: 0; }
+
+  /* KPI TABLE */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .kpi-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px 18px;
+    background: #fff;
+    border: 1px solid var(--sand);
+    border-radius: 4px;
+  }
+
+  .kpi-dot {
+    width: 8px; height: 8px;
+    background: var(--teal);
+    border-radius: 50%;
+    margin-top: 6px;
+    flex-shrink: 0;
+  }
+
+  .kpi-item .kpi-label {
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+
+  .kpi-item .kpi-target {
+    font-size: 12px;
+    color: var(--teal);
+    font-weight: 600;
+    margin-bottom: 2px;
+  }
+
+  .kpi-item .kpi-desc { font-size: 12px; color: var(--muted); }
+
+  /* CLOSING NOTE */
+  .closing-note {
+    background: var(--teal-light);
+    border-left: 3px solid var(--teal);
+    padding: 24px 28px;
+    border-radius: 0 4px 4px 0;
+    margin-top: 20px;
+  }
+
+  .closing-note p {
+    font-size: 14px;
+    color: #2A4A4E;
+    line-height: 1.7;
+    margin: 0;
+  }
+
+  /* FOOTER */
+  .footer {
+    background: var(--ink);
+    color: rgba(247,244,239,0.5);
+    padding: 24px 56px;
+    font-size: 11px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+  }
+
+  .footer strong { color: var(--paper); }
+
+  .divider { height: 1px; background: var(--sand); margin: 48px 0; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-meta">Campaign Brief · Coloplast Ireland · 2025</div>
+    <h1>Live <em>Fully.</em><br>No Exceptions.</h1>
+    <div class="header-sub">A digital awareness and engagement campaign for SpeediCath Flex in the Irish market</div>
+    <div class="header-pills">
+      <span class="pill">Continence Care</span>
+      <span class="pill">Awareness Campaign</span>
+      <span class="pill">Multi-Channel</span>
+      <span class="pill">Consumer + HCP</span>
+      <span class="pill">Digital-First</span>
+    </div>
+  </div>
+
+  <!-- AUTHOR STRIP -->
+  <div class="author-strip">
+    <span>Prepared by <strong>Aastha Gautam</strong></span>
+    <span class="role">Candidate · Associate Market Manager · aasthaxgautam@gmail.com</span>
+  </div>
+
+  <!-- BODY -->
+  <div class="body">
+
+    <!-- SITUATION -->
+    <div class="section">
+      <div class="section-label">01 — Situation and Insight</div>
+      <h2>The barrier is not awareness of the condition.<br>It is the story people tell themselves about it.</h2>
+      <p>Research consistently shows that a significant proportion of adults living with continence conditions delay seeking help, not because they are unaware that treatment exists, but because asking feels like admitting something they are not ready to admit. According to the Continence Foundation of Australia and mirrored in European public health research, fewer than half of people affected by bladder or bowel conditions seek medical advice, despite the availability of effective management options.</p>
+      <p>The insight that sharpens this campaign is not that people are uninformed. It is that they have already made a quiet decision: they will manage around their condition rather than through it. They reorganise their life, limit spontaneity, and stop planning for things that feel uncertain. The opportunity for Coloplast is to interrupt that quiet resignation before it becomes permanent.</p>
+      <p>SpeediCath Flex is already a clinically strong product with real differentiation: compact, discreet, and designed for an active life. The goal of this campaign is not to introduce it as a new product, but to reach the people who need it and have not yet been reached, and to give healthcare professionals the tools and confidence to make it their first recommendation.</p>
+
+      <div class="insight-card">
+        <p>People do not avoid treatment because they lack information. They avoid it because asking out loud makes the condition real. The right campaign does not educate. It gives people permission.</p>
+        <span class="source">Strategic insight derived from continence care patient behaviour research, HSE Ireland and European Association of Urology guidance</span>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat-box">
+          <div class="number">1 in 3</div>
+          <div class="label">Adults experience bladder or bowel control issues at some point in their lives</div>
+          <span class="source-tag">HSE Ireland / ICS</span>
+        </div>
+        <div class="stat-box">
+          <div class="number">Under 50%</div>
+          <div class="label">Of those affected seek medical support, with stigma and embarrassment cited as primary barriers</div>
+          <span class="source-tag">European Association of Urology, 2022</span>
+        </div>
+        <div class="stat-box">
+          <div class="number">6 to 7 yrs</div>
+          <div class="label">Average time between symptom onset and first clinical consultation for continence conditions</div>
+          <span class="source-tag">Bladder and Bowel Community, UK</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- OBJECTIVES -->
+    <div class="section">
+      <div class="section-label">02 — Campaign Objectives</div>
+      <h2>What success looks like.</h2>
+
+      <div class="strategy-grid">
+        <div class="strategy-card">
+          <div class="icon">🎯</div>
+          <h3>Reach the unreached</h3>
+          <p>Connect with adults who are living with continence conditions but have not yet engaged with any clinical pathway or product, using digital channels to meet them where the conversation is already happening quietly.</p>
+        </div>
+        <div class="strategy-card">
+          <div class="icon">🏥</div>
+          <h3>Equip HCPs to recommend first</h3>
+          <p>Ensure that urology nurses, continence advisors, and GPs across Ireland have the clinical evidence, patient-facing materials, and product confidence to position SpeediCath Flex as the default recommendation.</p>
+        </div>
+        <div class="strategy-card">
+          <div class="icon">📱</div>
+          <h3>Build a qualified pipeline</h3>
+          <p>Drive sample requests, trial registrations, and direct service sign-ups through digital channels, creating a CRM pipeline for ongoing engagement beyond the campaign window.</p>
+        </div>
+        <div class="strategy-card">
+          <div class="icon">💬</div>
+          <h3>Shift the cultural frame</h3>
+          <p>Move the conversation from limitation and concealment toward informed, active management. Give people a different story to tell themselves about what living with this condition can look like.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- AUDIENCE -->
+    <div class="section">
+      <div class="section-label">03 — Target Audience</div>
+      <h2>Two audiences. One strategic truth.</h2>
+      <p>The campaign runs on two parallel tracks. Consumer and HCP messaging are distinct in tone and content, but both are anchored in the same strategic truth: that active, confident management of a continence condition is possible, and that Coloplast makes it easier.</p>
+
+      <div class="strategy-grid">
+        <div class="strategy-card">
+          <div class="icon">👤</div>
+          <h3>Consumer: The Quiet Adapter</h3>
+          <p>Adults aged 35 to 65, living with a diagnosed or undiagnosed continence condition. Currently reorganising their life around the condition rather than treating it. Motivated by discretion, independence, and the desire to maintain their identity beyond the diagnosis. Most likely to engage through search and social, not through clinical channels.</p>
+        </div>
+        <div class="strategy-card">
+          <div class="icon">🩺</div>
+          <h3>HCP: The Trusted Gatekeeper</h3>
+          <p>Urology nurses, continence advisors, and GPs across Ireland. Highly influential at the point of referral and diagnosis. Currently under-equipped with Coloplast-specific recommendation tools. Receptive to clinical evidence, peer validation, and patient-facing resources they can use in consultation.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- HCP SECTION - beefed up -->
+    <div class="section">
+      <div class="section-label">04 — HCP Engagement Strategy</div>
+      <h2>The nurse in the room is the most powerful media channel.</h2>
+      <p>In continence care, the HCP recommendation is often the first and only moment a patient hears about a product option. That conversation happens in a 10-minute consultation, often at the point of diagnosis, when the patient is least able to absorb information. Coloplast's job is to make that conversation easier, faster, and more confident.</p>
+
+      <div class="hcp-journey">
+        <div class="hcp-card">
+          <h4>What HCPs need from Coloplast</h4>
+          <ul>
+            <li>Clear, concise clinical evidence for SpeediCath Flex vs. alternatives</li>
+            <li>Patient-friendly explainer materials they can hand over in consultation</li>
+            <li>A simple sample request process with fast fulfilment</li>
+            <li>Continuing education support and congress presence</li>
+            <li>A single point of contact within Coloplast's commercial team</li>
+          </ul>
+        </div>
+        <div class="hcp-card">
+          <h4>Campaign touchpoints for HCPs</h4>
+          <ul>
+            <li>Sequenced email programme to urology nursing and continence advisory communities</li>
+            <li>LinkedIn content targeting urology and nursing professionals in Ireland</li>
+            <li>Presence at Irish Continence Society and urology nursing congresses</li>
+            <li>Detailing toolkit for Coloplast sales team: clinical leave-behinds and demo kits</li>
+            <li>Digital resource hub for HCPs: clinical data, patient referral packs, sample ordering</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hcp-full">
+        <h4>HCP email sequence: three-stage nurture</h4>
+        <ul>
+          <li>Email 1 (Week 1): Clinical introduction to SpeediCath Flex with key differentiators and sample request CTA</li>
+          <li>Email 2 (Week 3): Patient case study format showing real-world outcomes, link to HCP resource hub</li>
+          <li>Email 3 (Week 6): Patient-facing toolkit download, consultation guide, and congress event invite</li>
+          <li>Email 4 (Week 10): Feedback survey with incentive, reinforcing Coloplast as a long-term HCP partner</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- CHANNEL PLAN -->
+    <div class="section">
+      <div class="section-label">05 — Multi-Channel Activation Plan</div>
+      <h2>Where we show up and how.</h2>
+
+      <table class="channel-table">
+        <thead>
+          <tr>
+            <th>Channel</th>
+            <th>Audience</th>
+            <th>Activity</th>
+            <th>Priority</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Paid Social (Meta / Instagram)</strong></td>
+            <td>Consumer</td>
+            <td>Awareness and trial sign-up ads. Lifestyle-led creative showing real, active moments. Retargeting for warm audiences. A/B testing on messaging: permission vs. empowerment framing.</td>
+            <td><span class="tag">High</span></td>
+          </tr>
+          <tr>
+            <td><strong>Google Search (SEM)</strong></td>
+            <td>Consumer + HCP</td>
+            <td>Capture high-intent searches around catheter options, continence management, and product comparisons. Separate campaigns for consumer and HCP audiences with distinct landing pages.</td>
+            <td><span class="tag">High</span></td>
+          </tr>
+          <tr>
+            <td><strong>Email Marketing</strong></td>
+            <td>HCP + CRM</td>
+            <td>Four-stage sequenced launch programme for HCPs. Separate nurture track for consumer sample requesters. All tracked against open rate, CTR, and conversion benchmarks.</td>
+            <td><span class="tag">High</span></td>
+          </tr>
+          <tr>
+            <td><strong>Content Hub and SEO</strong></td>
+            <td>Consumer</td>
+            <td>"Live Fully" editorial content hub: real stories, product guides, and condition FAQs. Optimised for organic discovery around stigma-reducing, long-tail search terms.</td>
+            <td><span class="tag">Medium</span></td>
+          </tr>
+          <tr>
+            <td><strong>LinkedIn</strong></td>
+            <td>HCP</td>
+            <td>Thought leadership content for urology and nursing communities in Ireland. Product education posts, congress promotion, and Coloplast brand-building among clinical decision-makers.</td>
+            <td><span class="tag">Medium</span></td>
+          </tr>
+          <tr>
+            <td><strong>Direct Services Coordination</strong></td>
+            <td>Consumer</td>
+            <td>Align campaign messaging with Coloplast's Direct Services team to ensure sample fulfilment, onboarding communications, and follow-up nurture are consistent from first click to first delivery.</td>
+            <td><span class="tag">Medium</span></td>
+          </tr>
+          <tr>
+            <td><strong>Congress and Events</strong></td>
+            <td>HCP</td>
+            <td>Presence at Irish Continence Society annual event and urology nursing congresses. Demo kits, clinical data sheets, and patient referral packs for each attending HCP.</td>
+            <td><span class="tag">Supporting</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- TIMELINE -->
+    <div class="section">
+      <div class="section-label">06 — Phased Campaign Timeline</div>
+      <h2>Six months. Three phases.</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot">1</div>
+          <div class="timeline-content">
+            <h4>Pre-Campaign: Weeks 1 to 4 — Seed and Equip</h4>
+            <p>HCP email sequence begins. Sales team briefed with messaging toolkit and demo product. Content hub built and indexed. Paid media audiences seeded. Sample request landing page live and tested. Baseline metrics captured across all channels.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">2</div>
+          <div class="timeline-content">
+            <h4>Active Campaign: Weeks 5 to 12 — Activate and Amplify</h4>
+            <p>Full paid media live across Meta and Google. Consumer campaign launches with A/B creative testing in week 5. HCP email sequence at stage 2. Social content calendar running weekly. Congress presence in this window where applicable. Week 8 check-in: reallocate budget based on early performance data.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">3</div>
+          <div class="timeline-content">
+            <h4>Sustain and Convert: Weeks 13 to 24 — Optimise and Retain</h4>
+            <p>Retargeting campaigns for warm consumer leads. CRM nurture sequences for trial sign-ups. HCP email stages 3 and 4 deployed. Mid-point reporting to Commercial, Clinical, and Logistics stakeholders at week 16. Final campaign review and learnings packaged for global marketing team.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- KPIs - with context -->
+    <div class="section">
+      <div class="section-label">07 — KPIs and Measurement Framework</div>
+      <h2>How we know it is working.</h2>
+      <p>Targets below are informed by publicly available MedTech digital marketing benchmarks (Demand Gen Report, 2023) and comparable consumer health campaign performance data. They are intended as a starting framework to be stress-tested against Coloplast Ireland's internal baselines before the campaign goes live.</p>
+
+      <div class="kpi-grid">
+        <div class="kpi-item">
+          <div class="kpi-dot"></div>
+          <div>
+            <div class="kpi-label">Trial and Sample Requests</div>
+            <div class="kpi-target">Target: 400 to 600 in 12 weeks</div>
+            <div class="kpi-desc">Primary conversion metric. Based on comparable consumer health product sample campaigns in markets of similar size to Ireland.</div>
+          </div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-dot"></div>
+          <div>
+            <div class="kpi-label">HCP Email Open and Click Rate</div>
+            <div class="kpi-target">Target: 28 to 32% open rate, 6%+ CTR</div>
+            <div class="kpi-desc">Benchmarked against MedTech HCP email industry averages (Mailchimp Healthcare Benchmarks, 2023). Tracked per email stage and segment.</div>
+          </div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-dot"></div>
+          <div>
+            <div class="kpi-label">Paid Social Engagement Rate</div>
+            <div class="kpi-target">Target: 3% to 4% average</div>
+            <div class="kpi-desc">Above healthcare industry average of 1.7% (Rival IQ, 2023), reflecting the more targeted audience segmentation and lifestyle-led creative approach.</div>
+          </div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-dot"></div>
+          <div>
+            <div class="kpi-label">Cost Per Lead (CPL)</div>
+            <div class="kpi-target">Optimise toward lowest-CPL channel mix</div>
+            <div class="kpi-desc">Tracked weekly across SEM and paid social from week 1. Budget reallocated at week 8 checkpoint toward channels delivering below-target CPL.</div>
+          </div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-dot"></div>
+          <div>
+            <div class="kpi-label">Content Hub Traffic</div>
+            <div class="kpi-target">Target: 20% month-on-month growth</div>
+            <div class="kpi-desc">SEO baseline captured at launch. Organic growth tracked monthly against indexed content volume and keyword ranking improvements.</div>
+          </div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-dot"></div>
+          <div>
+            <div class="kpi-label">HCP Recommendation Intent</div>
+            <div class="kpi-target">Target: 40% unaided recall at 6 months</div>
+            <div class="kpi-desc">Surveyed via Coloplast sales team touchpoints at months 3 and 6. Baseline set at campaign launch through sales team qualitative feedback.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- CLOSING NOTE - trimmed -->
+    <div class="section">
+      <div class="section-label">08 — A Note</div>
+      <div class="closing-note">
+        <p>This brief represents one way into the problem. The insight, the channel mix, and the KPI framework are all open to challenge. I built it because I wanted to show how I think about a marketing problem: starting with the human behaviour, building the strategy around it, and keeping measurement close throughout. I would welcome any conversation about the thinking behind it.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <span><strong>Aastha Gautam</strong> · Associate Market Manager Candidate · Coloplast Ireland</span>
+    <span>aasthaxgautam@gmail.com · linkedin.com/in/aasthaxgautam</span>
+  </div>
+
+</div>
+</body>
+</html>
